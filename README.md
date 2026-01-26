@@ -16,7 +16,6 @@ features:
       2.1 WIP closeness but on dynamic %% instead of static numbers
       
   History:
-    Shows how many guessess the player made w/time,date,number of guesses, and exact guesses
-    
-      (stored in browser so F5 doesnt delete them)
+    Shows how many guessess the player made w/time,date,number of guesses, and exact guesses   
+    (stored in browser so F5 doesnt delete them)
   
