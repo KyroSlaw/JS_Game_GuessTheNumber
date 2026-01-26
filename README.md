@@ -9,6 +9,7 @@ features:
     (1-10 numbers, 1-100 numbers, 1-1000 numbers)
     
   Hint system:
+  
     1. distance (shows if guessed number is smaller or bigger than the "secret number")
     
     2. closeness (shows if guessed number is closer in distances of 5="You are on fire", 15="You are getting hotter", 15+="You are cold")
