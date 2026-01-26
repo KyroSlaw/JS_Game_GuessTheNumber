@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 20px auto; text-align: center; }
+        .hidden { display: none; }
+        .error { border: 2px solid red; }
+        .message { margin: 15px 0; font-weight: bold; }
+        .history-item { border-bottom: 1px solid #ccc; padding: 10px; text-align: left; }
+        input[type="text"] { padding: 8px; width: 60px; }
+        button { padding: 8px 15px; cursor: pointer; }
+        #historySection { margin-top: 30px; border-top: 2px solid #333; }
+    </style>
+    
+</head>
+<body>
+
+    <h1>Uhádni číslo!</h1>
+
+    <div id="startScreen">
+        <label for="difficulty">Vyber obtížnost:</label>
+        <select id="difficulty">
+            <option value="10">1 - 10</option>
+            <option value="100" selected>1 - 100</option>
+            <option value="1000">1 - 1000</option>
+        </select>
+        <br><br>
+        <button id="startBtn">Začít hru</button>
+    </div>
+
+    <div id="gameScreen" class="hidden">
+        <p id="rangeInfo"></p>
+        <form id="guessForm">
+            <input type="text" id="guessInput" placeholder="???">
+            <button type="submit">Hádat</button>
+        </form>
+        <p id="feedback" class="message"></p>
+        <button id="restartBtn" class="hidden">Zkusit znovu</button>
+    </div>
+
+    <div id="historySection">
+        <h2>Historie her</h2>
+        <div id="historyList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
